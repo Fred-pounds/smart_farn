@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "617718070788",
+    "firebase_url": "https://smart-farm-a27c0-default-rtdb.firebaseio.com",
+    "project_id": "smart-farm-a27c0",
+    "storage_bucket": "smart-farm-a27c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:617718070788:android:ae0241b35766c516eaff51",
+        "android_client_info": {
+          "package_name": "com.example.smart_farm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVMUpoQD5x12IS-zAEOO5t_GcpMkf6I7M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
